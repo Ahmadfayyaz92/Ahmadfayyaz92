@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Consultation Request</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Request a Free Consultation</h1>
+        <form id="consultation-form">
+            <div class="form-group">
+                <label for="name">Name and Family:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="country">Country for Project:</label>
+                <select id="country" name="country" required>
+                    <option value="">Select a country</option>
+                    <option value="Bahrain">Bahrain</option>
+                    <option value="Kuwait">Kuwait</option>
+                    <option value="Oman">Oman</option>
+                    <option value="Qatar">Qatar</option>
+                    <option value="Saudi Arabia">Saudi Arabia</option>
+                    <option value="United Arab Emirates">United Arab Emirates</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="project-description">Project Description:</label>
+                <textarea id="project-description" name="project-description" rows="6" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="contact">Contact Information (Email or Phone):</label>
+                <input type="text" id="contact" name="contact" required>
+            </div>
+            <button type="submit">Send Request</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
